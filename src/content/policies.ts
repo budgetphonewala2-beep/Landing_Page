@@ -160,7 +160,9 @@ export const policies: Policy[] = [
   {
     slug: "/terms-and-conditions",
     title: "Terms & Conditions",
-    summary: `The terms that apply when you browse this website or buy mobile accessories from ${site.name}.`,
+    summary: `The terms that apply when you browse this website or the app, or buy new phones, second-hand phones or accessories from ${site.name}.`,
+    callout:
+      "Second-hand phones are sold with no shop warranty, no guarantee and no exchange. New phones carry only the manufacturer's warranty. A phone that arrives damaged, dead or wrong can always be reported within 7 days of delivery.",
     sections: [
       {
         heading: "1. About these terms",
@@ -172,7 +174,9 @@ export const policies: Policy[] = [
         heading: "2. Our products",
         paragraphs: [
           "We sell brand-new mobile accessories such as chargers, cables, earbuds and earphones, phone covers, power banks and smartwatches. Every accessory is new and supplied in its original packaging.",
-          "We also sell pre-owned smartphones. Each pre-owned phone is a single unit and is sold in the condition described to you before purchase, including its storage, colour, battery health, any cosmetic marks and the accessories included. The price of each phone is shared with you on WhatsApp or at the store before you pay. Any warranty on a pre-owned phone is as stated to you in writing for that unit.",
+          "We sell new smartphones and second-hand (pre-owned) smartphones. Every phone listing in the app and every bill says clearly whether the phone is New or Second-hand.",
+          "New phones are supplied in the brand's sealed box and carry only the manufacturer's warranty, as per the manufacturer's policy.",
+          "Each second-hand phone is a single unit, checked by us and sold as checked, in the condition described to you before purchase: its storage, colour, condition grade, battery health, any cosmetic marks and the accessories included. Second-hand phones are sold with no shop warranty, no guarantee and no exchange. If a second-hand phone is still within its manufacturer's warranty period, you can claim that remaining warranty from the manufacturer.",
           "Product photos are for illustration. Colour and packaging may vary slightly from the photo. Compatibility with your phone model is confirmed with you before payment when you tell us your model.",
         ],
       },
@@ -187,7 +191,7 @@ export const policies: Policy[] = [
         heading: "3a. The BudgetPhonewala app",
         paragraphs: [
           "You can also browse and buy phones in the BudgetPhonewala mobile app. Browsing needs no account; to save phones, check out or track orders you sign in with email or Google. Keep your sign-in details private and give correct delivery and contact details.",
-          "In the app each pre-owned phone is a single unit. When you start checkout the phone is held for you for a short time; if payment is not completed in that time the hold is released. The final price, delivery charge and any discount are calculated by our server and shown before you pay, and an order is confirmed only after your payment is verified (or, for cash on delivery, accepted by the store).",
+          "In the app each phone is shown as New or Second-hand, with its terms of sale, before you pay. Each second-hand phone is a single unit. When you start checkout the phone is held for you for a short time; if payment is not completed in that time the hold is released. The final price, delivery charge and any discount are calculated by our server and shown before you pay, and an order is confirmed only after your payment is verified (or, for cash on delivery, accepted by the store).",
           "An estimate for a phone you want to sell or exchange is not a final offer. The final offer is made after we inspect the phone.",
           "You can delete your app account at any time, as described in our Privacy Policy.",
         ],
@@ -207,8 +211,23 @@ export const policies: Policy[] = [
       {
         heading: "6. Warranty",
         paragraphs: [
-          "Where a product comes with a manufacturer or brand warranty, the warranty period and terms are those stated by the brand on the product, its packaging or its warranty card. We help you with warranty claims for products bought from us.",
-          "Warranty does not cover physical damage, liquid damage, misuse, or damage caused by using non-compatible chargers or power sources.",
+          `${site.name} is not responsible for the performance or the warranty of any device sold. Warranty, if any, is provided only by the manufacturer and as per the manufacturer's policy only; claims are made at the brand's authorised service centre with the bill we give you. We are happy to help you find the service centre.`,
+          "Second-hand phones: no shop warranty, no guarantee and no exchange. Any remaining manufacturer warranty is claimed from the manufacturer.",
+          "New phones: the manufacturer's warranty as stated on the product, its packaging or its warranty card.",
+          "Manufacturer warranties usually do not cover physical damage, liquid damage, misuse, or damage caused by non-compatible chargers or power sources.",
+        ],
+      },
+      {
+        heading: "6a. Goods once sold",
+        paragraphs: [
+          "Goods once sold are not taken back, until and unless approved by the manufacturer. This does not limit your right to report a phone or accessory that arrives damaged, dead, not as described or not the item you ordered: see our Return & Replacement Policy.",
+          "A product bought on finance (EMI) cannot be resold before the EMI is closed.",
+        ],
+      },
+      {
+        heading: "6b. GST on second-hand phones",
+        paragraphs: [
+          "GST on second-hand mobile phones is charged under the margin scheme of GST. The value of supply of a second-hand phone is determined in accordance with section 15(5) of the Central Goods and Services Tax Act, 2017 read with rule 32(5) of the Central Goods and Services Tax Rules, 2017.",
         ],
       },
       {
@@ -369,15 +388,16 @@ export const policies: Policy[] = [
   {
     slug: "/return-policy",
     title: "Return & Replacement Policy",
-    summary: "What to do if you receive a damaged, defective or wrong product.",
-    callout: "Report a damaged, defective or wrong item within 7 days of delivery and we will replace it or give you a full refund.",
+    summary: "What to do if you receive a damaged, defective or wrong product. This is the only return we offer: goods once sold are otherwise not taken back or exchanged.",
+    callout: "Report a damaged, dead, defective or wrong item within 7 days of delivery and we will replace it or give you a full refund.",
     sections: [
       {
         heading: "1. What is covered",
         paragraphs: ["You can request a replacement or a full refund within 7 days of delivery (or store pickup) if:"],
         bullets: [
           "The product arrived physically damaged.",
-          "The product does not work or has a manufacturing defect.",
+          "The product does not work (dead on arrival) or has a manufacturing defect.",
+          "A second-hand phone is not in the condition described in its listing (grade, battery health, marks or accessories).",
           "You received a different product, model or colour from what you ordered.",
           "The product is not compatible with the phone model you told us before purchase.",
         ],
@@ -385,9 +405,9 @@ export const policies: Policy[] = [
       {
         heading: "2. How to request a return",
         bullets: [
-          `Message us on WhatsApp (${site.contact.whatsapp}) within 7 days of delivery with your name, order details and clear photos or a short video of the issue.`,
+          `In the app: Orders > your order > Request return. Or message us on WhatsApp (${site.contact.whatsapp}) within 7 days of delivery with your name, order details and clear photos or a short video of the issue.`,
           "We reply within 1 working day and arrange a courier pickup or ask you to return the item to our store.",
-          "The product must be returned with its original box, all accessories and the bill.",
+          "The product must be returned with its original box, all accessories and the bill, with any screen lock and Apple ID or Google account removed.",
         ],
       },
       {
@@ -405,10 +425,11 @@ export const policies: Policy[] = [
       {
         heading: "5. Not covered",
         bullets: [
-          "Change of mind on opened products.",
+          "Change of mind, or exchange for another phone or product.",
+          "Second-hand phones for any reason other than those in section 1: they are sold with no shop warranty, no guarantee and no exchange.",
           "Opened earbuds and earphones, for hygiene reasons, unless defective or the wrong item was sent.",
           "Damage caused after delivery: drops, liquid, misuse or unauthorised repair.",
-          "Requests made more than 7 days after delivery. After 7 days, defects are handled under the brand warranty, where one applies, and we help you with the claim.",
+          "Requests made more than 7 days after delivery. After 7 days, defects are handled only under the manufacturer's warranty, where one applies, at the brand's authorised service centre.",
         ],
       },
       {

@@ -14,18 +14,18 @@ import { WHATSAPP_ENQUIRY, hasWhatsApp, site, whatsappHref } from "@/config/site
 export const metadata: Metadata = {
   title: "BudgetPhonewala app",
   description:
-    "The BudgetPhonewala app lets you browse quality-checked pre-owned phones from our Pandharpur store, buy securely, track orders and sell or exchange your old phone.",
+    "The BudgetPhonewala app lets you browse new and quality-checked second-hand phones from our Pandharpur store, buy securely, track orders and sell your old phone.",
   alternates: { canonical: "/app" },
   robots: { index: true, follow: true },
 };
 
 /** What the app does, in the order a customer meets it. Keep every line true for the live app. */
 const FEATURES = [
-  { icon: PhoneIcon, title: "Browse pre-owned phones", body: "See every phone in our store with real photos, price, condition grade, battery health, storage and accessories. No account needed to browse." },
+  { icon: PhoneIcon, title: "New and second-hand phones", body: "Every phone is marked New or Second-hand. Second-hand phones show real photos, condition grade, battery health and accessories. No account needed to browse." },
   { icon: TagIcon, title: "Search by budget", body: "Filter by brand, price, storage and condition to find a phone that fits your budget." },
   { icon: ShieldCheckIcon, title: "Buy securely", body: "Sign in with email or Google, add a delivery address and pay online through Razorpay. Prices and delivery charges are calculated by our server and shown before you pay." },
   { icon: InvoiceIcon, title: "Track your orders", body: "Follow each order from confirmation to delivery or store pickup, and see your order history." },
-  { icon: ReturnIcon, title: "Returns and warranty", body: "Request a return or a warranty claim in the app and follow its status." },
+  { icon: ReturnIcon, title: "Clear terms of sale", body: "See each phone's terms before you pay, and report a phone that arrives damaged, dead or wrong within 7 days, right in the app." },
   { icon: ChatIcon, title: "Sell or exchange your phone", body: "Send the details and photos of your old phone and get an offer from the store." },
 ];
 
@@ -41,7 +41,7 @@ export default function AppPage() {
           <h1 className="page-hero__title">The BudgetPhonewala app</h1>
           <p className="page-hero__lede">
             The official app of the BudgetPhonewala store in Pandharpur, Maharashtra. It helps you buy a quality-checked
-            pre-owned phone from our store without visiting in person, and sell or exchange the phone you have now.
+            new or second-hand phone from our store without visiting in person, and sell the phone you have now.
           </p>
         </div>
       </section>
