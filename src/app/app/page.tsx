@@ -74,7 +74,7 @@ export default function AppPage() {
                 Browsing the app needs no account. You sign in only to save phones, check out and track your orders. You
                 can sign in with your email and a password, with your Google account, or on iPhone with Sign in with Apple.
                 Each phone shows its terms of sale and its warranty before you pay: new phones carry the brand&apos;s
-                warranty, and some second-hand phones come with a 3 to 12 month shop warranty.
+                warranty, and some second-hand phones come with a 6 or 12 month shop warranty.
               </p>
               <p>
                 When you use Google sign-in, Google shares your name, email address and profile picture with us. We use
