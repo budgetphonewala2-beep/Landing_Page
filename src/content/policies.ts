@@ -162,7 +162,7 @@ export const policies: Policy[] = [
     title: "Terms & Conditions",
     summary: `The terms that apply when you browse this website or the app, or buy new phones, second-hand phones or accessories from ${site.name}.`,
     callout:
-      "Second-hand phones are sold with no shop warranty, no guarantee and no exchange. New phones carry only the manufacturer's warranty. A phone that arrives damaged, dead or wrong can always be reported within 7 days of delivery.",
+      "Some second-hand phones come with a shop warranty of 3, 6, 9 or 12 months, shown on that phone and on your bill; all others are sold with no shop warranty, no guarantee and no exchange. New phones carry the manufacturer's warranty. A phone that arrives damaged, dead or wrong can always be reported within 7 days of delivery.",
     sections: [
       {
         heading: "1. About these terms",
@@ -176,7 +176,7 @@ export const policies: Policy[] = [
           "We sell brand-new mobile accessories such as chargers, cables, earbuds and earphones, phone covers, power banks and smartwatches. Every accessory is new and supplied in its original packaging.",
           "We sell new smartphones and second-hand (pre-owned) smartphones. Every phone listing in the app and every bill says clearly whether the phone is New or Second-hand.",
           "New phones are supplied in the brand's sealed box and carry only the manufacturer's warranty, as per the manufacturer's policy.",
-          "Each second-hand phone is a single unit, checked by us and sold as checked, in the condition described to you before purchase: its storage, colour, condition grade, battery health, any cosmetic marks and the accessories included. Second-hand phones are sold with no shop warranty, no guarantee and no exchange. If a second-hand phone is still within its manufacturer's warranty period, you can claim that remaining warranty from the manufacturer.",
+          "Each second-hand phone is a single unit, checked by us and sold as checked, in the condition described to you before purchase: its storage, colour, condition grade, battery health, any cosmetic marks and the accessories included. If a second-hand phone comes with a shop warranty, its period (3, 6, 9 or 12 months) is shown on that phone before you buy and printed on your bill. Second-hand phones without a shop warranty period are sold with no shop warranty, no guarantee and no exchange. If a second-hand phone is still within its manufacturer's warranty period, you can claim that remaining warranty from the manufacturer.",
           "Product photos are for illustration. Colour and packaging may vary slightly from the photo. Compatibility with your phone model is confirmed with you before payment when you tell us your model.",
         ],
       },
@@ -211,8 +211,9 @@ export const policies: Policy[] = [
       {
         heading: "6. Warranty",
         paragraphs: [
-          `${site.name} is not responsible for the performance or the warranty of any device sold. Warranty, if any, is provided only by the manufacturer and as per the manufacturer's policy only; claims are made at the brand's authorised service centre with the bill we give you. We are happy to help you find the service centre.`,
-          "Second-hand phones: no shop warranty, no guarantee and no exchange. Any remaining manufacturer warranty is claimed from the manufacturer.",
+          `Except for a shop warranty shown on a phone's listing and bill (below), ${site.name} is not responsible for the performance or the warranty of any device sold. Other warranty, if any, is provided only by the manufacturer and as per the manufacturer's policy only; claims are made at the brand's authorised service centre with the bill we give you. We are happy to help you find the service centre.`,
+          "Shop warranty: where a phone's listing and bill show a shop warranty period (3, 6, 9 or 12 months), we cover hardware and functional faults not caused by you for that period from delivery or pickup. Claim it in the app (Orders > your order > Warranty claim) or at the store; we inspect the phone and repair, replace or refund it. Physical or liquid damage, misuse and repair by anyone else are not covered.",
+          "Second-hand phones without a shop warranty period: no shop warranty, no guarantee and no exchange. Any remaining manufacturer warranty is claimed from the manufacturer.",
           "New phones: the manufacturer's warranty as stated on the product, its packaging or its warranty card.",
           "Manufacturer warranties usually do not cover physical damage, liquid damage, misuse, or damage caused by non-compatible chargers or power sources.",
         ],
@@ -426,7 +427,7 @@ export const policies: Policy[] = [
         heading: "5. Not covered",
         bullets: [
           "Change of mind, or exchange for another phone or product.",
-          "Second-hand phones for any reason other than those in section 1: they are sold with no shop warranty, no guarantee and no exchange.",
+          "Second-hand phones for any reason other than those in section 1. Faults that appear later are handled under the phone's shop warranty, if its listing and bill show one.",
           "Opened earbuds and earphones, for hygiene reasons, unless defective or the wrong item was sent.",
           "Damage caused after delivery: drops, liquid, misuse or unauthorised repair.",
           "Requests made more than 7 days after delivery. After 7 days, defects are handled only under the manufacturer's warranty, where one applies, at the brand's authorised service centre.",

@@ -178,8 +178,8 @@ export default function HomePage() {
               <p className="section__lede">
                 iPhones and Samsung phones in our store right now. Message us for
                 the price and full condition before you buy. New phones carry the
-                brand&apos;s warranty only; second-hand phones are sold as checked,
-                with no shop warranty. See our{" "}
+                brand&apos;s warranty; some second-hand phones also come with a 3 to
+                12 month shop warranty, shown on the phone. See our{" "}
                 <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>.
               </p>
             </div>
