@@ -3,9 +3,9 @@
  * PRE-OWNED PHONES
  * ============================================================================
  *
- * Phones in the shop right now. These are pre-owned units, so each one is
- * listed individually and the price is shared on WhatsApp (the "Ask price"
- * button pre-fills the model).
+ * Phones in the shop right now. Second-hand phones are single units, so each
+ * one is listed individually; add `type: "new"` for a sealed new phone. The
+ * price is shared on WhatsApp (the "Ask price" button pre-fills the model).
  *
  * PHOTOS: publish only the cropped copies in `public/phones/`. Never publish
  * a photo that shows the shelf label: the label carries the IMEI number.
@@ -24,6 +24,8 @@ export type Phone = {
   image: string;
   /** false = sold. */
   available: boolean;
+  /** "new" for a sealed new phone; leave out for a second-hand phone. */
+  type?: "new" | "used";
 };
 
 export const phones: Phone[] = [
@@ -58,7 +60,7 @@ export const phones: Phone[] = [
   {
     slug: "iphone-14-pro-128gb-space-black",
     name: "Apple iPhone 14 Pro",
-    details: "128 GB, Space Black, battery health 100%, in warranty",
+    details: "128 GB, Space Black, battery health 100%, remaining brand warranty",
     image: "/phones/iphone-14-pro-128gb-space-black.jpg",
     available: true,
   },

@@ -13,7 +13,7 @@ function PhoneCard({ phone }: { phone: Phone }) {
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 25vw"
         />
-        <span className="product__badge product__badge--preowned">Pre-owned</span>
+        <span className="product__badge product__badge--preowned">{phone.type === "new" ? "New" : "Second-hand"}</span>
       </div>
 
       <div className="product__body">
@@ -43,7 +43,7 @@ function PhoneCard({ phone }: { phone: Phone }) {
   );
 }
 
-/** Pre-owned phones currently in the shop. Renders nothing when none are listed. */
+/** New and second-hand phones currently in the shop. Renders nothing when none are listed. */
 export function PhoneGrid() {
   if (phonesInStock.length === 0) return null;
 

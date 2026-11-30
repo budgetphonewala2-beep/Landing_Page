@@ -23,7 +23,7 @@ export default function PricingPage() {
           <p className="page-hero__lede">
             Every accessory has one fixed price in Indian Rupees (₹), including
             applicable taxes. The price you see is the price you pay for the item.
-            Pre-owned phones are priced individually; ask us on WhatsApp.
+            New and second-hand phones are priced individually; see them in our app or ask us on WhatsApp.
             {priceRange
               ? ` Accessory prices range from ${formatINR(priceRange.min)} to ${formatINR(priceRange.max)} across ${inStock.length} products in stock.`
               : ""}
@@ -48,11 +48,10 @@ export default function PricingPage() {
           <div className="container">
             <div className="section__head">
               <h2 id="phones-title" className="section__title">
-                Pre-owned phones
+                New and second-hand phones
               </h2>
               <p className="section__lede">
-                Each pre-owned phone is priced on its own model, storage and
-                condition. Tap a phone to get its price and full condition on
+                Each phone is priced on its own model, storage and condition. Tap a phone to get its price and full condition on
                 WhatsApp before you buy.
               </p>
             </div>

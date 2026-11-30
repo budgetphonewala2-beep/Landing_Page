@@ -21,6 +21,7 @@ import {
 import {
   WHATSAPP_ENQUIRY,
   addressLines,
+  appLinks,
   hasWhatsApp,
   mapsHref,
   site,
@@ -105,6 +106,35 @@ export default function HomePage() {
         </ul>
       </section>
 
+      {/* ------------------------------------------------------------- app */}
+      <section className="section" aria-labelledby="app-title">
+        <div className="container">
+          <div className="contact-panel reveal">
+            <div>
+              <h2 id="app-title" className="contact-panel__title">
+                Get the BudgetPhonewala app
+              </h2>
+              <p className="contact-panel__text">
+                Browse new and second-hand phones from our store with real photos,
+                see each phone&apos;s terms before you pay, buy securely, track your
+                order and sell your old phone. Free on Android and iPhone.
+              </p>
+              <div className="btn-row">
+                <a href={appLinks.playStore} className="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
+                </a>
+                <a href={appLinks.appStore} className="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                  Download on the App Store
+                </a>
+                <Link href="/app" className="btn btn--secondary">
+                  About the app
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ------------------------------------------------------ categories */}
       <section className="section" aria-labelledby="categories-title">
         <div className="container">
@@ -137,18 +167,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ------------------------------------------------ pre-owned phones */}
+      {/* ------------------------------------------ new and second-hand phones */}
       {phonesInStock.length > 0 && (
         <section id="phones" className="section" aria-labelledby="phones-title">
           <div className="container">
             <div className="section__head reveal">
               <h2 id="phones-title" className="section__title">
-                Pre-owned phones
+                New and second-hand phones
               </h2>
               <p className="section__lede">
-                iPhones and Samsung phones in our store right now. Each phone is
-                a single pre-owned unit. Message us for its price and full
-                condition before you buy.
+                iPhones and Samsung phones in our store right now. Message us for
+                the price and full condition before you buy. New phones carry the
+                brand&apos;s warranty only; second-hand phones are sold as checked,
+                with no shop warranty. See our{" "}
+                <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>.
               </p>
             </div>
             <PhoneGrid />

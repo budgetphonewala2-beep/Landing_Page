@@ -9,7 +9,7 @@ import {
   ShieldCheckIcon,
   TagIcon,
 } from "@/components/Icons";
-import { WHATSAPP_ENQUIRY, hasWhatsApp, site, whatsappHref } from "@/config/site";
+import { WHATSAPP_ENQUIRY, appLinks, hasWhatsApp, site, whatsappHref } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "BudgetPhonewala app",
@@ -26,11 +26,11 @@ const FEATURES = [
   { icon: ShieldCheckIcon, title: "Buy securely", body: "Sign in with email or Google, add a delivery address and pay online through Razorpay. Prices and delivery charges are calculated by our server and shown before you pay." },
   { icon: InvoiceIcon, title: "Track your orders", body: "Follow each order from confirmation to delivery or store pickup, and see your order history." },
   { icon: ReturnIcon, title: "Clear terms of sale", body: "See each phone's terms before you pay, and report a phone that arrives damaged, dead or wrong within 7 days, right in the app." },
-  { icon: ChatIcon, title: "Sell or exchange your phone", body: "Send the details and photos of your old phone and get an offer from the store." },
+  { icon: ChatIcon, title: "Sell your phone", body: "Send the details and photos of your old phone and get an offer from the store, or trade it in." },
 ];
 
-const APP_STORE_URL = "https://apps.apple.com/in/app/budgetphonewala/id6832192441";
-const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=in.budgetphonewala.app";
+const APP_STORE_URL = appLinks.appStore;
+const PLAY_STORE_URL = appLinks.playStore;
 
 export default function AppPage() {
   return (
@@ -73,6 +73,8 @@ export default function AppPage() {
               <p>
                 Browsing the app needs no account. You sign in only to save phones, check out and track your orders. You
                 can sign in with your email and a password, with your Google account, or on iPhone with Sign in with Apple.
+                Each phone shows its terms of sale before you pay: new phones carry the brand&apos;s warranty only, and
+                second-hand phones are sold as checked, with no shop warranty.
               </p>
               <p>
                 When you use Google sign-in, Google shares your name, email address and profile picture with us. We use

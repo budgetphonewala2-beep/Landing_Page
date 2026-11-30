@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
-import { addressLines, policyLinks, site } from "@/config/site";
+import { addressLines, appLinks, policyLinks, site } from "@/config/site";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -28,6 +28,21 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/contact-us">Contact Us</Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="footer__heading">Get the app</h2>
+            <ul className="footer__list">
+              <li>
+                <a href={appLinks.playStore} target="_blank" rel="noopener noreferrer">Google Play (Android)</a>
+              </li>
+              <li>
+                <a href={appLinks.appStore} target="_blank" rel="noopener noreferrer">App Store (iPhone)</a>
+              </li>
+              <li>
+                <Link href="/app">About the app</Link>
               </li>
             </ul>
           </div>
