@@ -276,14 +276,14 @@ export const policies: Policy[] = [
   {
     slug: "/shipping-policy",
     title: "Shipping & Delivery Policy",
-    summary: "How and when your accessories are packed, dispatched and delivered.",
+    summary: "How and when your phones and accessories are packed, dispatched and delivered anywhere in India.",
     callout:
-      "Orders are dispatched within 1 to 2 working days and usually delivered within 3 to 7 working days across India. Store pickup in Pandharpur is free and usually ready the same day.",
+      "We deliver phones anywhere in India for a flat ₹999. Orders are dispatched within 1 to 2 working days and usually delivered within 3 to 7 working days. Store pickup in Pandharpur is free and usually ready the same day.",
     sections: [
       {
         heading: "1. Delivery options",
         bullets: [
-          "Home delivery to serviceable PIN codes across India through courier partners.",
+          "Home delivery to any PIN code in India through courier partners (Army Post Office / FPO addresses are not served by couriers).",
           `Free store pickup from ${addressLines().join(", ")}, during business hours (${site.contact.hours}).`,
         ],
       },
@@ -303,7 +303,8 @@ export const policies: Policy[] = [
       {
         heading: "4. Shipping charges",
         paragraphs: [
-          "Any delivery charge for your order is shown to you before payment and is never added after payment. Store pickup is free.",
+          "Phones ordered in the BudgetPhonewala app: flat ₹999 home delivery anywhere in India, the same for every state and PIN code.",
+          "The delivery charge is shown at checkout before you pay and is never added after payment. Store pickup is free.",
         ],
       },
       {
